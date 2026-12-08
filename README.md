@@ -53,7 +53,7 @@ multimodal-urban-scene-summarization/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/multimodal-urban-scene-summarization.git
+git clone https://github.com/DharshiniVasudevan/multimodal-urban-scene-summarization.git
 cd multimodal-urban-scene-summarization
 pip install -r requirements.txt
 ```
